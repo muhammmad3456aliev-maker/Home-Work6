@@ -612,6 +612,120 @@ body {
     font-size: 13px;
 }
 
+.ft {
+    width: 100%;
+    background: white;
+    padding: 50px 20px 30px;
+}
+
+.fb {
+    max-width: 1160px;
+    margin: auto;
+}
+
+.ft-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.fc {
+    display: flex;
+    flex-direction: column;
+}
+
+.fc-brand {
+    gap: 25px;
+}
+
+.fl img {
+    width: 100px;
+    display: block;
+}
+
+.fs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.fs img {
+    width: 28px;
+    height: 28px;
+}
+
+.fn {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.fn p {
+    margin: 0;
+    color: #4f5660;
+    font-size: 13px;
+}
+
+.fcontact {
+    justify-content: space-between;
+    min-height: 150px;
+}
+
+.fphone {
+    margin: 0 0 10px;
+    color: #38a8e0;
+    font-size: 14px;
+}
+
+.fmail {
+    margin: 0;
+    color: #4f5660;
+    font-size: 13px;
+}
+
+.freq {
+    margin-top: 20px;
+}
+
+.freq p {
+    margin: 0;
+    color: #9aa2ad;
+    font-size: 11px;
+    line-height: 18px;
+}
+
+.ft-line {
+    height: 1px;
+    background: #eceff3;
+    margin: 40px 0 25px;
+}
+
+.ft-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.ft-bottom p {
+    margin: 0;
+    color: #9aa2ad;
+    font-size: 11px;
+}
+
+.fdoc {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.fdoc p {
+    margin: 0;
+    color: #9aa2ad;
+    font-size: 11px;
+}
+
 @media (max-width: 500px) {
     .hh-in {
         gap: 15px;
@@ -883,6 +997,45 @@ body {
 
 .s6-bottom button {
     width: 100%;
+}
+
+.ft {
+    padding: 35px 15px;
+}
+
+.ft-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+
+.fc-brand {
+    align-items: center;
+}
+
+.fs {
+    justify-content: center;
+}
+
+.fn {
+    align-items: center;
+}
+
+.fcontact {
+    align-items: center;
+}
+
+.ft-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+}
+
+.fdoc {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
 }
 
 }
