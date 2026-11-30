@@ -439,6 +439,64 @@ body {
     color: #5c6470;
 }
 
+.section5 {
+    padding: 60px 20px;
+    background: #eef2f6;
+}
+
+.s5 {
+    max-width: 1040px;
+    margin: auto;
+    padding: 40px;
+    background: #f8fafc;
+    border-radius: 30px;
+}
+
+.s5-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.s5-card {
+    width: 48%;
+    min-height: 215px;
+    background: #e7eef3;
+    border-radius: 20px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.s5-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.s5-img img {
+    width: 100%;
+    max-width: 240px;
+}
+
+.s5-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.s5-text h2 {
+    font-size: 20px;
+    color: #25292e;
+    margin-bottom: 14px;
+}
+
+.s5-text p {
+    font-size: 13px;
+    line-height: 21px;
+    color: #565e67;
+    margin-bottom: 10px;
+}
+
 @media (max-width: 500px) {
     .hh-in {
         gap: 15px;
@@ -641,6 +699,33 @@ body {
 
 .s4-bottom p {
     text-align: center;
+}
+
+.section5 {
+    padding: 30px 15px;
+}
+
+.s5 {
+    padding: 20px 15px;
+}
+
+.s5-cards {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.s5-card {
+    width: 100%;
+    min-height: 180px;
+    padding: 24px 20px;
+}
+
+.s5-text h2 {
+    font-size: 18px;
+}
+
+.s5-text p {
+    font-size: 12px;
 }
 
 }
