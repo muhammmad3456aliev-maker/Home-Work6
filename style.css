@@ -2,10 +2,12 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
 }
 
 .logo img {
@@ -68,6 +70,7 @@ body {
     background-position: center top;
     background-repeat: no-repeat;
     position: relative;
+    width: 100%;
 }
 
 .section1 {
@@ -111,6 +114,10 @@ body {
     width: 35%;
 }
 
+.s-img img {
+    max-width: 100%;
+}
+
 .wave {
     width: 100%;
     height: 50px;
@@ -144,6 +151,7 @@ body {
 .s2 {
     max-width: 1060px;
     margin: auto;
+    width: 100%;
 }
 
 .s2 h2 {
@@ -159,6 +167,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    width: 100%;
 }
 
 .s2-left {
@@ -177,12 +186,14 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
+    width: 100%;
 }
 
 .s2-row {
     display: flex;
     align-items: center;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .row1 {
@@ -269,6 +280,7 @@ body {
 .s3 {
     max-width: 1160px;
     margin: auto;
+    width: 100%;
 }
 
 .s3 h2 {
@@ -287,7 +299,6 @@ body {
 
 .s3-card {
     width: 22%;
-    box-sizing: border-box;
     background: #ebf1f5;
     border-radius: 20px;
     padding: 30px 20px;
@@ -327,23 +338,22 @@ body {
 
 .s3-text {
     width: 100%;
-}
-
-.s3-text {
     flex: 1;
 }
 
 .section4 {
-     background-size: cover;
+    background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
-   background-image: url(./image/Group\ 132.png);
+    background-image: url("./image/Group 132.png");
+    width: 100%;
 }
 
 .s4 {
     max-width: 920px;
     margin: auto;
     text-align: center;
+    width: 100%;
 }
 
 .s4 h2 {
@@ -391,10 +401,12 @@ body {
     padding: 35px 20px;
     gap: 25px;
     position: relative;
+    width: 100%;
 }
 
 .s4-card {
     flex: 1;
+    min-width: 0;
     text-align: left;
 }
 
@@ -450,6 +462,7 @@ body {
     padding: 40px;
     background: #f8fafc;
     border-radius: 30px;
+    width: 100%;
 }
 
 .s5-cards {
@@ -459,12 +472,11 @@ body {
 }
 
 .s5-card {
-    width: 48%;
+    width: 47%;
     min-height: 215px;
     background: #e7eef3;
     border-radius: 20px;
     padding: 30px;
-    box-sizing: border-box;
 }
 
 .s5-img {
@@ -505,6 +517,7 @@ body {
 .s6 {
     max-width: 900px;
     margin: auto;
+    width: 100%;
 }
 
 .s6 h2 {
@@ -521,15 +534,17 @@ body {
 }
 
 .s6-perk {
-    width: 33%;
+    width: 30%;
     display: flex;
     align-items: flex-start;
     gap: 12px;
+    min-width: 0;
 }
 
 .s6-perk img {
     width: 38px;
     height: 38px;
+    flex-shrink: 0;
 }
 
 .s6-perk p {
@@ -542,11 +557,13 @@ body {
     background: white;
     border-radius: 24px;
     padding: 28px 25px;
+    width: 100%;
 }
 
 .s6-table {
     width: 100%;
     border-spacing: 0 6px;
+    table-layout: fixed;
 }
 
 .s6-table th {
@@ -554,16 +571,14 @@ body {
     font-size: 12px;
     text-align: left;
     padding: 10px;
+    overflow-wrap: break-word;
 }
 
 .s6-table td {
     padding: 15px 10px;
     font-size: 13px;
     color: #23272e;
-}
-
-.s6-table tr:nth-child(even) {
-    background: #f2f4f7;
+    overflow-wrap: break-word;
 }
 
 .s6-total {
@@ -590,11 +605,13 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
+    min-width: 0;
 }
 
 .s6-info img {
     width: 44px;
     height: 44px;
+    flex-shrink: 0;
 }
 
 .s6-info p {
@@ -610,6 +627,7 @@ body {
     background: #f05626;
     color: white;
     font-size: 13px;
+    flex-shrink: 0;
 }
 
 .ft {
@@ -621,6 +639,7 @@ body {
 .fb {
     max-width: 1160px;
     margin: auto;
+    width: 100%;
 }
 
 .ft-top {
@@ -633,6 +652,7 @@ body {
 .fc {
     display: flex;
     flex-direction: column;
+    min-width: 0;
 }
 
 .fc-brand {
@@ -822,7 +842,6 @@ body {
     .frameworks,
     .testing {
         width: 100%;
-        box-sizing: border-box;
         text-align: center;
     }
 
@@ -830,8 +849,7 @@ body {
     .db,
     .docker,
     .git {
-        width: calc(50% - 5px);
-        box-sizing: border-box;
+        width: 45%;
         text-align: center;
     }
 
@@ -880,162 +898,161 @@ body {
         margin-bottom: 0;
     }
 
-.section4 {
-    padding: 40px 15px;
-}
+    .section4 {
+        padding: 40px 15px;
+    }
 
-.s4 h2 {
-    font-size: 24px;
-}
+    .s4 h2 {
+        font-size: 24px;
+    }
 
-.s4-p {
-    font-size: 12px;
-    line-height: 19px;
-}
+    .s4-p {
+        font-size: 12px;
+        line-height: 19px;
+    }
 
-.s4-laptop {
-    margin-top: 30px;
-}
+    .s4-laptop {
+        margin-top: 30px;
+    }
 
-.s4-play {
-    width: 48px;
-    height: 48px;
-    font-size: 20px;
-}
+    .s4-play {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
 
-.s4-cards {
-    flex-direction: column;
-    padding: 25px 20px;
-    gap: 20px;
-}
+    .s4-cards {
+        flex-direction: column;
+        padding: 25px 20px;
+        gap: 20px;
+    }
 
-.s4-card h3 {
-    font-size: 24px;
-}
+    .s4-card h3 {
+        font-size: 24px;
+    }
 
-.s4-card h4 {
-    font-size: 14px;
-}
+    .s4-card h4 {
+        font-size: 14px;
+    }
 
-.s4-card p {
-    font-size: 12px;
-}
+    .s4-card p {
+        font-size: 12px;
+    }
 
-.s4-bottom {
-    flex-direction: column;
-    gap: 10px;
-}
+    .s4-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
 
-.s4-bottom p {
-    text-align: center;
-}
+    .s4-bottom p {
+        text-align: center;
+    }
 
-.section5 {
-    padding: 30px 15px;
-}
+    .section5 {
+        padding: 30px 15px;
+    }
 
-.s5 {
-    padding: 20px 15px;
-}
+    .s5 {
+        padding: 20px 15px;
+    }
 
-.s5-cards {
-    flex-direction: column;
-    gap: 15px;
-}
+    .s5-cards {
+        flex-direction: column;
+        gap: 15px;
+    }
 
-.s5-card {
-    width: 100%;
-    min-height: 180px;
-    padding: 24px 20px;
-}
+    .s5-card {
+        width: 100%;
+        min-height: 180px;
+        padding: 24px 20px;
+    }
 
-.s5-text h2 {
-    font-size: 18px;
-}
+    .s5-text h2 {
+        font-size: 18px;
+    }
 
-.s5-text p {
-    font-size: 12px;
-}
+    .s5-text p {
+        font-size: 12px;
+    }
 
-.section6 {
-    padding: 40px 15px;
-}
+    .section6 {
+        padding: 40px 15px;
+    }
 
-.s6 h2 {
-    font-size: 24px;
-    margin-bottom: 25px;
-}
+    .s6 h2 {
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
 
-.s6-perks {
-    flex-direction: column;
-    gap: 18px;
-}
+    .s6-perks {
+        flex-direction: column;
+        gap: 18px;
+    }
 
-.s6-perk {
-    width: 100%;
-}
+    .s6-perk {
+        width: 100%;
+    }
 
-.s6-card {
-    padding: 15px 8px;
-}
+    .s6-card {
+        padding: 15px 8px;
+    }
 
-.s6-table th {
-    font-size: 10px;
-    padding: 7px 4px;
-}
+    .s6-table th {
+        font-size: 10px;
+        padding: 7px 4px;
+    }
 
-.s6-table td {
-    font-size: 10px;
-    padding: 12px 4px;
-}
+    .s6-table td {
+        font-size: 10px;
+        padding: 12px 4px;
+    }
 
-.s6-bottom {
-    flex-direction: column;
-    align-items: stretch;
-    padding: 20px;
-}
+    .s6-bottom {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px;
+    }
 
-.s6-bottom button {
-    width: 100%;
-}
+    .s6-bottom button {
+        width: 100%;
+    }
 
-.ft {
-    padding: 35px 15px;
-}
+    .ft {
+        padding: 35px 15px;
+    }
 
-.ft-top {
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 30px;
-}
+    .ft-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
 
-.fc-brand {
-    align-items: center;
-}
+    .fc-brand {
+        align-items: center;
+    }
 
-.fs {
-    justify-content: center;
-}
+    .fs {
+        justify-content: center;
+    }
 
-.fn {
-    align-items: center;
-}
+    .fn {
+        align-items: center;
+    }
 
-.fcontact {
-    align-items: center;
-}
+    .fcontact {
+        align-items: center;
+    }
 
-.ft-bottom {
-    flex-direction: column;
-    text-align: center;
-    gap: 15px;
-}
+    .ft-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
 
-.fdoc {
-    flex-direction: column;
-    gap: 12px;
-    text-align: center;
-}
-
+    .fdoc {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
 }
